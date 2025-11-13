@@ -14,7 +14,8 @@
         "test:ci": "vitest run",
         "test:coverage": "vitest run --coverage",
         "setup": "chmod +x setup.sh && ./setup.sh",
-        "install-with-npm": "npm install && npm run build"
+        "install-with-npm": "npm install && npm run build",
+        "force-npm-build": "rm -f pnpm-lock.yaml && npm install && npm run build"
     },
     "dependencies": {
         "@hookform/resolvers": "^5.1.1",
